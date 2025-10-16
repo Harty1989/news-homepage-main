@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en" class="sm:flex sm:h-screen sm:items-center sm:justify-center">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description"
+    content="News homepage showcasing Web 3.0 trends, popular articles, and the latest tech insights.">
+  <link rel="icon" type="image/png" sizes="32x32" href="./assets/images/favicon-32x32.png">
+  <link rel="stylesheet" href="src/output.css">
+
+  <title>Frontend Mentor | News homepage</title>
+
+</head>
+
+<body class="p-4 sm:w-[70%] sm:h-[80vh]">
+
+  <!-- header ToDo hide menu... Section I -->
+  <header class="sm:mb-12">
+    <nav class="flex justify-between items-center md:justify-between">
+      <div class="logo">
+        <img class="h-4 sm:h-8" src="./assets/images/logo.svg" alt="News Logo">
+      </div>
+      <div class="menu hidden 
+      md:flex sm:gap-6 sm:"> <!-- Menu items hidden on mobile screen -->
+        <a href="#">Home</a>
+        <a href="#">New</a>
+        <a href="#">Popular</a>
+        <a href="#">Trending</a>
+        <a href="#">Categories</a>
+      </div>
+      <div class="hamburger md:hidden">
+        <!-- Burger menu button -->
+        <button id="menu-btn" class="md:hidden p-2">
+          <svg xmlns="http://www.w3.org/2000/svg" class="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16" />
+          </svg>
+      </div>
+    </nav>
+  </header>
+
+  <!-- mobile menu -->
+  <div class=" hidden fixed w-2/3 h-screen bg-white p-6  top-0 right-0 
+  flex flex-col gap-6 pt-48 pl-6" id="mobile-menu">
+    <button class="text-6xl text-black absolute top-2 right-4 font-light" id="close-btn" aria-label="Close menu">
+      &times;
+    </button>
+    <a href="#">Home</a>
+    <a href="#">New</a>
+    <a href="#">Popular</a>
+    <a href="#">Trending</a>
+    <a href="#">Categories</a>
+  </div>
+
+  <!-- main content-->
+  <main class="sm:grid sm:grid-cols-3 sm:grid-rows-3 sm:gap-6">
+
+    <!-- Image Section II -->
+    <section class="sm:col-start-1 sm:col-end-3">
+      <!-- mobile image add more for desktop -->
+      <img class="hidden sm:block sm:h-60 sm:w-full" src="assets/images/image-web-3-desktop.jpg"
+        alt="image-web-3-desktop" srcset="assets/images/image-web-3-desktop.jpg">
+      <img class="h-75 w-full sm:hidden" src="assets/images/image-web-3-mobile.jpg" alt="image-web-3-mobile">
+    </section>
+
+
+    <!-- Title Section III -->
+    <section class="sm:col-start-1 sm:col-end-1 sm:row-start-2 sm:row-end-2">
+      <h1 class="text-3xl font-extrabold mr-30 my-2 text-left
+      sm:m-0 sm:text-6xl">The Bright Future of Web 3.0?</h1>
+    </section>
+
+
+    <!-- Paragraph and Button Section IV -->
+    <section class="sm:col-start-2 sm:row-start-2">
+      <p class="my-2 text-dark-grayish-blue sm:mr-4">
+        We dive into the next evolution of the web that claims to put the power of the platforms back into the hands of
+        the people.
+        But is it really fulfilling its promise?
+      </p>
+      <button class="bg-soft-red px-8 py-2 my-2 sm:mt-8 text-very-dark-blue font-semibold tracking-[0.2rem]"
+        aria-label="Read more about Web 3.0">READ
+        MORE</button>
+    </section>
+
+    <!-- Aside and Articles Section V -->
+    <aside class="my-6 bg-very-dark-blue p-6 text-white
+    sm:col-start-3 sm:row-start-1 sm:row-end-3 sm:m-0">
+      <h2 class="text-soft-orange text-3xl font-semibold">New</h2>
+      <div class="article">
+        <h3>Hydrogen VS Electric Cars</h3>
+        <p>Will hydrogen-fueled cars ever catch up to EVs?</p>
+      </div>
+      <div class="article">
+        <h3>The Downsides of AI Artistry</h3>
+        <p>What are the possible adverse effects of on-demand AI image generation?</p>
+      </div>
+      <div class="article">
+        <h3>Is VC Funding Drying Up?</h3>
+        <p>Private funding by VC firms is down 50% YOY. We take a look at what that means.</p>
+      </div>
+    </aside>
+
+    <!-- Numbered Articles Section VI -->
+    <section class="my-8 sm:m-0 sm:flex sm:flex-row sm:col-start-1 sm:col-end-4 sm:row-start-3 sm:row-end-3">
+      <div class="article-numbered">
+        <img src="assets/images/image-retro-pcs.jpg" alt="image-top-laptops">
+        <div>
+          <h4>01</h4>
+          <h5>Reviving Retro PCs</h5>
+          <p>What happens when old PCs are given modern upgrades?</p>
+        </div>
+      </div>
+      <div class="article-numbered">
+        <img src="assets/images/image-top-laptops.jpg" alt="image-top-laptops">
+        <div>
+          <h4>02</h4>
+          <h5>Top 10 Laptops of 2022</h5>
+          <p>Our best picks for various needs and budgets.</p>
+        </div>
+      </div>
+      <div class="article-numbered">
+        <img src="assets/images/image-gaming-growth.jpg" alt="image-gaming-growth">
+        <div>
+          <h4>03</h4>
+          <h5>The Growth of Gaming</h5>
+          <p>How the pandemic has sparked fresh opportunities.</p>
+        </div>
+      </div>
+    </section>
+
+  </main>
+</body>
+<script src="src/script.js"></script>
+
+</html>

@@ -1,0 +1,124 @@
+@import "tailwindcss";
+
+/* ---------------------------------------
+   Custom Theme Tokens (Tailwind v4+)
+--------------------------------------- */
+@theme {
+  /* Colors */
+  --color-soft-orange: hsl(35, 77%, 62%);
+  --color-soft-red: hsl(5, 85%, 63%);
+  --color-off-white: hsl(36, 100%, 99%);
+  --color-grayish-blue: hsl(233, 8%, 79%);
+  --color-dark-grayish-blue: hsl(236, 13%, 42%);
+  --color-very-dark-blue: hsl(240, 100%, 5%);
+
+  /* Typography */
+  --font-inter: "Inter", sans-serif;
+  --text-base: 15px; /* Body copy font size */
+}
+
+/* ---------------------------------------
+   Custom Fonts (local font files)
+--------------------------------------- */
+@font-face {
+  font-family: "Inter";
+  src: url("../assets/fonts/static/Inter-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: "Inter";
+  src: url("../assets/fonts/static/Inter-Bold.ttf") format("truetype");
+  font-weight: 700;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: "Inter";
+  src: url("../assets/fonts/static/Inter-ExtraBold.ttf") format("truetype");
+  font-weight: 800;
+  font-style: normal;
+}
+
+/* ---------------------------------------
+   Base Styles
+--------------------------------------- */
+@layer base {
+  html {
+    font-family: var(--font-inter);
+    font-size: var(--text-base);
+    background-color: var(--color-off-white);
+  }
+
+  body {
+    margin: 0;
+    line-height: 1.6;
+  }
+}
+
+/* ---------------------------------------
+   Component Styles */
+
+.article-numbered {
+  @apply flex my-4;
+}
+
+.article-numbered h4 {
+  @apply text-2xl text-soft-red font-semibold;
+}
+
+.article-numbered h5 {
+  @apply text-lg text-very-dark-blue font-bold my-2;
+}
+
+.article-numbered p {
+  @apply text-sm text-dark-grayish-blue;
+}
+
+.article-numbered img {
+  @apply w-1/3 mr-6 sm:h-fit;
+}
+.article-numbered div {
+  @apply w-2/3;
+}
+
+.article {
+  @apply border-b-1 border-grayish-blue my-6 pb-6;
+}
+
+.article:last-child {
+  @apply border-0 pb-0 mb-0;
+}
+
+.article h3 {
+  @apply text-lg font-bold mb-2;
+}
+
+.article p {
+  @apply text-sm text-dark-grayish-blue;
+}
+
+#mobile-menu a {
+  @apply font-semibold text-very-dark-blue tracking-widest;
+}
+
+a {
+  @apply text-dark-grayish-blue;
+}
+
+a:hover {
+  @apply cursor-pointer text-soft-red;
+}
+
+.article h3:hover {
+  @apply cursor-pointer text-soft-orange;
+}
+
+section button:hover {
+  @apply cursor-pointer bg-very-dark-blue text-off-white;
+}
+
+h5:hover {
+  @apply cursor-pointer text-soft-red;
+}
